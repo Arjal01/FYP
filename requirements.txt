@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+scipy
+mne
+nilearn
+pennylane
+qiskit
+streamlit
+shap
+torch
